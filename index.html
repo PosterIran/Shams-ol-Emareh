@@ -5,7 +5,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#171717">
-
   <title>مراسم چهلم | یادبود پدر</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,7 +51,7 @@
     }
 
     .title {
-      font-size: 27px;
+      font-size: 26px;
       font-weight: 600;
       color: #e3c99a;
       margin-bottom: 8px;
@@ -104,37 +103,48 @@
       border-radius: 10px;
     }
 
-    .date-box .date {
+    .date {
       color: #e3c99a;
       font-size: 21px;
       font-weight: 600;
     }
 
-    .date-box .day {
+    .day {
       color: #ccc;
       font-size: 14px;
       margin-top: 5px;
     }
 
-    .address {
-      padding: 0 25px 20px;
+    .event {
+      margin: 0 25px 18px;
+      padding: 20px 16px;
+      border: 1px solid #66583f;
+      border-radius: 12px;
+      background: #292724;
+      line-height: 2.2;
     }
 
-    .address h3 {
+    .event h2 {
       color: #e3c99a;
-      font-size: 17px;
-      margin-bottom: 10px;
+      font-size: 19px;
+      margin-bottom: 8px;
     }
 
-    .address p {
+    .event p {
       color: #ccc;
       font-size: 14px;
-      line-height: 2;
+    }
+
+    .event .time {
+      color: #e3c99a;
+      font-size: 17px;
+      font-weight: 600;
+      margin: 8px 0;
     }
 
     .venue {
-      font-weight: 600;
       color: #eee;
+      font-weight: 600;
     }
 
     .maps {
@@ -212,9 +222,7 @@
 
     <header class="top">
       <div class="bismillah">بسم الله الرحمن الرحیم</div>
-
       <h1 class="title">مراسم چهلمین روز درگذشت</h1>
-
       <p class="subtitle">به یاد و گرامیداشت پدر عزیزمان</p>
     </header>
 
@@ -228,7 +236,6 @@
 
     <section class="memorial">
       <h2>یادش گرامی و روحش شاد</h2>
-
       <p>
         چهل روز از غروب ناباورانه حضورت گذشت،
         اما یاد و خاطره مهربانی‌هایت
@@ -238,21 +245,27 @@
 
     <section class="date-box">
       <div class="date">۱۱ دی ۱۴۰۵</div>
-      <div class="day">روز جمعه | مراسم ناهار</div>
+      <div class="day">روز جمعه</div>
     </section>
 
-    <section class="address">
-      <h3>نشانی محل برگزاری مراسم</h3>
+    <!-- مراسم مزار -->
+    <section class="event">
+      <h2>مراسم یادبود بر سر مزار</h2>
+      <p class="time">ساعت ۱۱ الی ۱۲</p>
+      <p class="venue">بهشت زهرا (س)</p>
+      <p>قطعه ۸۱، ردیف ۱۳۴، شماره ۱۵</p>
+    </section>
 
+    <!-- مراسم ناهار -->
+    <section class="event">
+      <h2>مراسم ناهار</h2>
       <p class="venue">تالار پذیرایی شمس‌العماره</p>
-
       <p>باقرشهر، بلوار شهید رجایی، سازمان آب</p>
     </section>
 
     <section class="maps">
-
       <div class="maps-title">
-        برای مسیریابی، یکی از برنامه‌های زیر را انتخاب کنید:
+        مسیریابی به تالار پذیرایی شمس‌العماره
       </div>
 
       <a
@@ -261,8 +274,7 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        <span>📍</span>
-        مسیریابی با گوگل‌مپ
+        📍 مسیریابی با گوگل‌مپ
       </a>
 
       <a
@@ -271,8 +283,7 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        <span>📍</span>
-        مسیریابی با بلد
+        📍 مسیریابی با بلد
       </a>
 
       <a
@@ -281,15 +292,13 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        <span>📍</span>
-        مسیریابی با نشان
+        📍 مسیریابی با نشان
       </a>
-
     </section>
 
     <footer class="footer">
-      حضور شما عزیزان موجب شادی روح آن مرحوم و
-      تسلی خاطر بازماندگان خواهد بود.
+      حضور شما عزیزان موجب شادی روح آن مرحوم
+      و تسلی خاطر بازماندگان خواهد بود.
       <br>
       <span class="heart">یادش همیشه در قلب ماست ♥</span>
     </footer>
